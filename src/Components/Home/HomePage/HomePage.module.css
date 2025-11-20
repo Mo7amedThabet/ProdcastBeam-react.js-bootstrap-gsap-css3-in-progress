@@ -1,0 +1,72 @@
+/* given background-color  */
+.HomePage{
+
+    background-color:#FFEDE8 ;
+   
+}
+
+
+
+/* button sucscibe sec1 */
+.subscribe{
+    color: white;
+    background-color: black;
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    margin-bottom: 100px;
+    
+    box-shadow: 0 0 20px rgba(205, 70, 49, 0.9);
+
+
+
+}
+.subscribe:hover{
+    transform: translateY(-4px) scale(1.05);
+    color:black;
+    background-color: #FFEDE8;
+
+}
+
+/* images section  */
+
+.sec1_images{
+      box-shadow: 0 0 20px rgba(205, 70, 49, 0.9);
+
+}
+.sec1_images:hover{
+     transform: translateY(-4px) scale(1.05);
+     box-shadow: 0 0 20px rgba(143, 4, 236, 0.9);
+    
+}
+
+
+
+/* supported by section */
+hr {
+    width: 100%;
+   
+  border: none;
+  height: 2px;
+  background: #000000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.container{
+    width: 50%;
+
+}
+
+.container p {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.spotify{
+    color: rgb(0, 255, 0);
+}
+.google{
+    color: tomato;
+}
